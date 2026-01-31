@@ -1,13 +1,101 @@
+
 body {
+  background: linear-gradient(120deg, #c2e9fb, #a1c4fd);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.game-container {
+  width: 320px;
+  height: 450px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.game-container .img-box{
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    margin: 20px auto;
+} 
+
+.game-container .img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.game-container .game-info h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.game-container .game-info .desp{
+  font-size: 12px;
+  color: #717171;
+  margin: 5px 0;
+}
+
+.game-container p {
+  margin: 6px 0;
+  font-size: 16px;
+  color: #555;
+  text-transform: capitalize;
+}
+
+.game-container .game-controls{
+    margin-top:15px 0;
+  font-weight: 500;
+}
+
+.game-container .game-controls button {
+  margin: 15px 10px;
+  padding: 10px 25px;
+  font-size: 16px;
+  color: #554ee8;
+ font-weight: 600;
+ text-transform: uppercase;
+  border: 2px solid #554ee8;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.game-container .game-controls button:hover {
+  background: #554ee8;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.game-container .game-controls .result{
+    padding-top: 15px;
+  font-weight: 600;
+  animation: fade 0.5s ease;
+}
+
+.game-container .result .lose{
+     color: #ff4757;
+}
+
+.game-container .result .lose svg{
+    vertical-align: middle;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
